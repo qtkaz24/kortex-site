@@ -1,0 +1,10 @@
+:root{color-scheme:light dark;--bg:#fff;--fg:#171717;--soft:#5c5c5c}
+@media(prefers-color-scheme:dark){:root{--bg:#111;--fg:#f2f2f2;--soft:#a6a6a6}.logo{filter:invert(1)}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 "Inter Variable","Segoe UI",system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:72px 24px}
+.logo{width:56px;height:56px}
+h1{font-size:34px;line-height:1.2;margin:20px 0 12px}
+h2{font-size:20px;margin:36px 0 8px}
+p,ul{margin:0 0 14px}ul{padding-left:22px}
+footer{margin-top:48px;color:var(--soft)}
+a{color:inherit}
